@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dark-core-v1';
+const CACHE_NAME = 'dark-core-v1-viral1';
 const urlsToCache = [
     './',
     './index.html',
